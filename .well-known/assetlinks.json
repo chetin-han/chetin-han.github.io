@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.chetin_han.jeogiyo",
+        "sha256_cert_fingerprints": ["DB:0A:A7:05:33:2D:28:2A:FE:12:56:DA:46:95:D3:23:BC:51:C9:28:D2:AA:B3:99:E1:4F:7A:65:EA:04:E5:8E"]
+      }
+    }]
